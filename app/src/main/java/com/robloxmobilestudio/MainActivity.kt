@@ -12,7 +12,7 @@ class MainActivity : Activity() {
         super.onCreate(savedInstanceState)
         val view = WebView(this)
         view.settings.javaScriptEnabled = true
-        view.settings.domStorageEnabled = true
+        view.settings.domStorageEnabled = true\n        // Allow the local editor page to load its HTTPS-hosted Three.js modules.\n        view.settings.allowUniversalAccessFromFileURLs = true
         view.webViewClient = WebViewClient()
         view.webChromeClient = WebChromeClient()
         setContentView(view)
